@@ -18,11 +18,7 @@ class DatabaseHelper {
 
   Future<Database> _initDatabase() async {
     String path = join(await getDatabasesPath(), 'app_database.db');
-    return await openDatabase(
-      path,
-      version: 1,
-      onCreate: _onCreate,
-    );
+    return await openDatabase(path, version: 1, onCreate: _onCreate);
   }
 
   Future<void> _onCreate(Database db, int version) async {
@@ -50,7 +46,11 @@ class DatabaseHelper {
   // Items CRUD
   Future<void> insertItem(Item item) async {
     final db = await database;
-    await db.insert('items', item.toMap(), conflictAlgorithm: ConflictAlgorithm.replace);
+    await db.insert(
+      'items',
+      item.toMap(),
+      conflictAlgorithm: ConflictAlgorithm.replace,
+    );
   }
 
   Future<List<Item>> getItems() async {
@@ -63,7 +63,12 @@ class DatabaseHelper {
 
   Future<void> updateItem(Item item) async {
     final db = await database;
-    await db.update('items', item.toMap(), where: 'id = ?', whereArgs: [item.id]);
+    await db.update(
+      'items',
+      item.toMap(),
+      where: 'id = ?',
+      whereArgs: [item.id],
+    );
   }
 
   Future<void> deleteItem(int id) async {
@@ -74,7 +79,11 @@ class DatabaseHelper {
   // User CRUD
   Future<void> insertUser(Map<String, dynamic> user) async {
     final db = await database;
-    await db.insert('users', user, conflictAlgorithm: ConflictAlgorithm.replace);
+    await db.insert(
+      'users',
+      user,
+      conflictAlgorithm: ConflictAlgorithm.replace,
+    );
   }
 
   Future<Map<String, dynamic>?> getUser() async {

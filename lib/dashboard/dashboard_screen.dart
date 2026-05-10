@@ -45,7 +45,7 @@ class DashboardScreen extends StatelessWidget {
         padding: const EdgeInsets.all(8.0),
         child:
             items.items.isEmpty
-                ? const Center(child: Text("No items yet"))
+                ? const Center(child: Text("No items yett"))
                 : GridView.builder(
                   gridDelegate: const SliverGridDelegateWithFixedCrossAxisCount(
                     crossAxisCount: 2,
