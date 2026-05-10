@@ -1,0 +1,20 @@
+{
+  "dart.flutterSdkPath": "C:\\Users\\abdelrahman farid\\AndroidTools\\flutter",
+  "dart.env": {
+    "ANDROID_HOME": "C:\\Users\\abdelrahman farid\\AppData\\Local\\Android\\Sdk"
+  },
+  "editor.formatOnSave": true,
+  "editor.defaultFormatter": "dart-code.dart-code",
+  "[dart]": {
+    "editor.formatOnSave": true,
+    "editor.defaultFormatter": "dart-code.dart-code",
+    "editor.codeActionsOnSave": {
+      "source.fixAll": true
+    }
+  },
+  "dart.lineLength": 80,
+  "search.exclude": {
+    "**/.dart_tool": true,
+    "**/build": true
+  }
+}
